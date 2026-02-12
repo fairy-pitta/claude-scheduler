@@ -1,0 +1,5 @@
+logs/
+jobs/
+prompts/
+*.log
+.DS_Store
